@@ -1,0 +1,107 @@
+/* Config */
+:root {
+    --ChatPanel-input-spacing: 10px;
+}
+
+
+/* Parent */
+.ChatPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* position: relative; */
+    padding: 15px;
+    overflow: auto;
+    scroll-behavior: smooth;
+    background-color: var(--theme-bg-secondary);
+}
+
+/* No Scrollbar */
+.ChatPanel {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+}
+
+.ChatPanel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+
+/* Items */
+
+.ChatPanel-item {
+
+}
+
+/* .ChatPanel > .BasicInput-buttons{
+  position: absolute;
+  bottom: var(--ChatPanel-input-spacing);
+  left: var(--ChatPanel-input-spacing);
+  right: var(--ChatPanel-input-spacing);
+} */
+
+/* Items : Message */
+
+.ChatPanel-message {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 80%;
+    align-self: flex-start;
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.ChatPanel-message p {
+    margin: 0;
+}
+
+.ChatPanel-message.bot {
+    align-self: flex-end;
+    background: #fff;
+    color: #000;
+}
+
+.ChatPanel-images {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    width: 100%;
+    margin-top: 8px;
+}
+
+.ChatPanel-images img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    object-fit: cover;
+}
+
+/* Items : Buttons */
+
+.ChatPanel-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Items : Buttons : Options */
+
+.ChatPanel-option {
+    padding: 12px;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.ChatPanel-option:hover {
+    background-color: #d1d5db;
+}

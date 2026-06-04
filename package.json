@@ -1,0 +1,75 @@
+{
+  "name": "embed-v3",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^7.0.2",
+    "@mui/material": "^7.0.2",
+    "@reduxjs/toolkit": "^2.7.0",
+    "@ricky0123/vad-web": "^0.0.23",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@types/jest": "^27.5.2",
+    "@types/node": "^16.18.126",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "axios": "1.13.5",
+    "gsap": "^3.13.0",
+    "js-cookie": "^3.0.5",
+    "notistack": "^3.0.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-hot-toast": "^2.5.2",
+    "react-icons": "^5.5.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.5.1",
+    "react-scripts": "5.0.1",
+    "react-toastify": "^11.0.5",
+    "sweetalert2": "^11.21.0",
+    "typescript": "^4.9.5",
+    "wavtools": "^0.1.5",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "prestart": "npm run sync:vad-assets",
+    "start": "react-app-rewired start",
+    "sync:vad-assets": "node scripts/sync-vad-assets.js",
+    "prebuild": "npm run sync:vad-assets && node scripts/write-build-version.js",
+    "build": "react-app-rewired build",
+    "postbuild": "rm -rf out && cp -R build out",
+    "test": "react-app-rewired test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      "chrome 83",
+      "android >= 8",
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/js-cookie": "^3.0.6",
+    "autoprefixer": "^10.4.21",
+    "playwright": "^1.58.2",
+    "postcss": "^8.5.3",
+    "react-app-rewired": "^2.2.1",
+    "tailwindcss": "^3.4.17"
+  }
+}

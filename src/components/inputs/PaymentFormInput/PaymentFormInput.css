@@ -1,0 +1,99 @@
+.BasicFormInput {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.BasicFormInput-row {
+    display: flex;
+    gap: 20px; /* Adjust spacing as needed */
+}
+
+.BasicFormInput-field {
+    flex: 1;
+}
+
+.BasicFormInput-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.BasicFormInput-lead {
+    font-size: 14px;
+    text-align: center;
+    color: var(--theme-black);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.BasicFormInput-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+}
+
+.BasicFormInput-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--theme-primary);
+}
+
+.BasicFormInput-input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.BasicFormInput-input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.BasicFormInput-submit {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, opacity 0.2s;
+}
+
+.BasicFormInput-submit:hover {
+    transform: scale(1.05);
+}
+
+.BasicFormInput-submit:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+.BasicFormInput-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+.BasicFormInput-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+ 

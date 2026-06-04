@@ -1,0 +1,190 @@
+.BasicAssistant {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    position: relative;
+}
+
+.BasicAssistant-image {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
+    display: block;
+}
+
+.BasicAssistant-mic-button {
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    border: none;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    z-index: 2;
+}
+
+
+/* .BasicAssistant-mic-button {
+  position: absolute;
+  bottom: 15px;
+  width: 80px;
+  height: 80px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background-image: url('../../../../public/assets/images/mic.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+} */
+
+.BasicAssistant-mic-icon {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.BasicAssistant-mic-button:hover {
+    filter: brightness(0.95);
+}
+
+.BasicAssistant-mic-button.active {
+    background: rgba(224, 231, 255, 0.95);
+    border-color: rgba(79, 70, 229, 0.35);
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.22);
+}
+
+.BasicAssistant-status {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    color: #f8fafc;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.22);
+    z-index: 2;
+}
+
+.BasicAssistant-status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #60a5fa;
+    box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.65);
+    animation: basicAssistantPulse 1.4s ease-out infinite;
+}
+
+@keyframes basicAssistantPulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.65);
+    }
+    70% {
+        transform: scale(1.08);
+        box-shadow: 0 0 0 10px rgba(96, 165, 250, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(96, 165, 250, 0);
+    }
+}
+
+/* Tablet & Mobile Adjustments */
+@media (max-width: 1024px) {
+    .BasicAssistant-image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .BasicAssistant-mic-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .BasicAssistant-mic-button {
+        width: 48px;
+        height: 48px;
+        bottom: 18px;
+    }
+
+    .BasicAssistant-status {
+        top: 14px;
+        left: 14px;
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .BasicAssistant {
+        height: 100vh;
+        height: 100svh;
+    }
+
+    .BasicAssistant-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.BasicAssistant-blocked {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(8, 12, 24, 0.68);
+    backdrop-filter: blur(8px);
+    z-index: 3;
+}
+
+.BasicAssistant-blocked-card {
+    max-width: 420px;
+    text-align: center;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 20px;
+    padding: 24px 28px;
+    color: #f8fafc;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.45);
+}
+
+.BasicAssistant-blocked-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.BasicAssistant-blocked-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #cbd5f5;
+    line-height: 1.5;
+}

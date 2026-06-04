@@ -1,0 +1,69 @@
+.BasicFormInput {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.BasicFormInput-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.BasicFormInput-lead {
+    font-size: 14px;
+    text-align: center;
+    color: #17265B
+}
+
+.BasicFormInput-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--theme-primary);
+    margin-bottom: 4px;
+}
+
+.BasicFormInput-copy {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+}
+
+.copy-value {
+    background-color: #dedfe3;
+    border-radius: 5px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.BasicFormInput-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    justify-content: center;
+}
+
+.BasicFormInput-submit {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, opacity 0.2s;
+    background-color: #17265B; /* primary background color */
+    color: #fff;
+}
+
+.BasicFormInput-submit:hover {
+    transform: scale(1.05);
+}
+
+.BasicFormInput-submit:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+  

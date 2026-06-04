@@ -1,0 +1,129 @@
+.DynamicFormInput {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.DynamicFormInput-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.DynamicFormInput-accordion {
+    width: 100%;
+}
+
+.DynamicFormInput-section {
+    background-color: #00000008;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.DynamicFormInput-section + .DynamicFormInput-section {
+    margin-top: 20px;
+}
+
+.DynamicFormInput-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 20px;
+    background-color: var(--theme-bg-secondary);
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.DynamicFormInput-header:hover {
+    opacity: 0.8;
+}
+
+.DynamicFormInput-icon {
+    margin-right: 8px;
+}
+
+.DynamicFormInput-icon-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: 8px;
+}
+
+.DynamicFormInput-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+    padding: 0;
+}
+
+.DynamicFormInput-content.open {
+    max-height: 300px;
+    padding: 12px;
+}
+
+.DynamicFormInput-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.DynamicFormInput-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--theme-black);
+}
+
+.DynamicFormInput-input,
+.DynamicFormInput textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.DynamicFormInput-counter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.DynamicFormInput-counter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.DynamicFormInput-counter button {
+    background-color: var(--theme-primary);
+    color: var(--theme-white);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.DynamicFormInput-counter button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.DynamicFormInput-counter button:hover:not(:disabled) {
+    transform: scale(1.1);
+}
+
+.DynamicFormInput textarea {
+    resize: vertical;
+    height: 80px;
+}
